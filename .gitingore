@@ -20,7 +20,7 @@ x86/
 .vs/
 # NuGet Packages
 *.nupkg
-*/packages/
+**/packages/*
 # Visual Studio cache files
 *.cachefile
 *.VisualState.xml
